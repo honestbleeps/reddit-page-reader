@@ -1,0 +1,13 @@
+{
+	"name": "reddit-page-reader",
+	"version": "0.1.0",
+	"private": true,
+	"description": "Finds people, posts, comments and votes on old and new Reddit pages",
+	"license": "MIT",
+	"scripts": {
+		"test": "node --test test/*.test.mjs"
+	},
+	"devDependencies": {
+		"jsdom": "31.3.0"
+	}
+}
